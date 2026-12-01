@@ -2,7 +2,7 @@
 
 Welcome! This site was built for **CSE 29 Lab 10** using *GitHub Pages*.
 
-![a nice view](https://picsum.photos/700/300)
+![a nice view](oceanside-pier-at-sunset.webp)
 
 > Made entirely in Markdown.
 
