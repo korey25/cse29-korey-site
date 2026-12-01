@@ -1,6 +1,6 @@
 # Hey, I'm Korey 👋🏼
 
-Welcome! This site was built for **CSE 29 Lab 10**.
+Welcome! This site was built for **CSE 29 Lab 10** using *GitHub Pages*.
 
 ![a nice view](https://picsum.photos/700/300)
 
@@ -10,10 +10,10 @@ Welcome! This site was built for **CSE 29 Lab 10**.
 
 ## Things I'm into
 
-- Baskeball
+- Basketball
 - Music
 
-Here's some 'inline code':
+Here's some `inline code`:
 
     printf("Hello, world!\n");
 
