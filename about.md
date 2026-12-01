@@ -12,7 +12,7 @@
 2. I like to play basketball and golf
 3. My favorite animal are turtles
 
-> Fun Fact about this page: it's just a text file.
+> Fun Fact about this page: This page took about 10 minutes to make.
 
 ---
 
